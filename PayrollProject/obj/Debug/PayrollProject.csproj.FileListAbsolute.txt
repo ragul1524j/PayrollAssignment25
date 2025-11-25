@@ -1,0 +1,6 @@
+C:\Infinite_Training\Practice_Problems\PayrollProject\bin\Debug\PayrollProject.dll
+C:\Infinite_Training\Practice_Problems\PayrollProject\bin\Debug\PayrollProject.pdb
+C:\Infinite_Training\Practice_Problems\PayrollProject\obj\Debug\PayrollProject.csproj.AssemblyReference.cache
+C:\Infinite_Training\Practice_Problems\PayrollProject\obj\Debug\PayrollProject.csproj.CoreCompileInputs.cache
+C:\Infinite_Training\Practice_Problems\PayrollProject\obj\Debug\PayrollProject.dll
+C:\Infinite_Training\Practice_Problems\PayrollProject\obj\Debug\PayrollProject.pdb

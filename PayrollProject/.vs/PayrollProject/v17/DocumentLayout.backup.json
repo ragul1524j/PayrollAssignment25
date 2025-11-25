@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Infinite_Training\\Practice_Problems\\PayrollProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{812F6737-C146-43E6-8A6C-ED3E97E363D6}|PayrollProject.csproj|c:\\infinite_training\\practice_problems\\payrollproject\\iemployeedatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812F6737-C146-43E6-8A6C-ED3E97E363D6}|PayrollProject.csproj|solutionrelative:iemployeedatareader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5E68127-0C3A-4148-8385-4A97A821E2B2}|..\\ConsoleApp\\ConsoleApp.csproj|c:\\infinite_training\\practice_problems\\consoleapp\\consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5E68127-0C3A-4148-8385-4A97A821E2B2}|..\\ConsoleApp\\ConsoleApp.csproj|c:\\infinite_training\\practice_problems\\consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812F6737-C146-43E6-8A6C-ED3E97E363D6}|PayrollProject.csproj|c:\\infinite_training\\practice_problems\\payrollproject\\payrollprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812F6737-C146-43E6-8A6C-ED3E97E363D6}|PayrollProject.csproj|solutionrelative:payrollprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812F6737-C146-43E6-8A6C-ED3E97E363D6}|PayrollProject.csproj|c:\\infinite_training\\practice_problems\\payrollproject\\employeerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812F6737-C146-43E6-8A6C-ED3E97E363D6}|PayrollProject.csproj|solutionrelative:employeerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812F6737-C146-43E6-8A6C-ED3E97E363D6}|PayrollProject.csproj|c:\\infinite_training\\practice_problems\\payrollproject\\mockemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812F6737-C146-43E6-8A6C-ED3E97E363D6}|PayrollProject.csproj|solutionrelative:mockemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{812F6737-C146-43E6-8A6C-ED3E97E363D6}|PayrollProject.csproj|c:\\infinite_training\\practice_problems\\payrollproject\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{812F6737-C146-43E6-8A6C-ED3E97E363D6}|PayrollProject.csproj|solutionrelative:class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IEmployeeDataReader.cs",
+              "DocumentMoniker": "C:\\Infinite_Training\\Practice_Problems\\PayrollProject\\IEmployeeDataReader.cs",
+              "RelativeDocumentMoniker": "IEmployeeDataReader.cs",
+              "ToolTip": "C:\\Infinite_Training\\Practice_Problems\\PayrollProject\\IEmployeeDataReader.cs*",
+              "RelativeToolTip": "IEmployeeDataReader.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:44:18.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConsoleApp",
+              "DocumentMoniker": "C:\\Infinite_Training\\Practice_Problems\\ConsoleApp\\ConsoleApp.csproj",
+              "RelativeDocumentMoniker": "..\\ConsoleApp\\ConsoleApp.csproj",
+              "ToolTip": "C:\\Infinite_Training\\Practice_Problems\\ConsoleApp\\ConsoleApp.csproj",
+              "RelativeToolTip": "..\\ConsoleApp\\ConsoleApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-25T11:33:24.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Infinite_Training\\Practice_Problems\\ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Infinite_Training\\Practice_Problems\\ConsoleApp\\Program.cs",
+              "RelativeToolTip": "..\\ConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:33:03.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PayrollProcessor.cs",
+              "DocumentMoniker": "C:\\Infinite_Training\\Practice_Problems\\PayrollProject\\PayrollProcessor.cs",
+              "RelativeDocumentMoniker": "PayrollProcessor.cs",
+              "ToolTip": "C:\\Infinite_Training\\Practice_Problems\\PayrollProject\\PayrollProcessor.cs*",
+              "RelativeToolTip": "PayrollProcessor.cs*",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:29:28.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MockEmployee.cs",
+              "DocumentMoniker": "C:\\Infinite_Training\\Practice_Problems\\PayrollProject\\MockEmployee.cs",
+              "RelativeDocumentMoniker": "MockEmployee.cs",
+              "ToolTip": "C:\\Infinite_Training\\Practice_Problems\\PayrollProject\\MockEmployee.cs*",
+              "RelativeToolTip": "MockEmployee.cs*",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAACkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:27:59.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeRecord.cs",
+              "DocumentMoniker": "C:\\Infinite_Training\\Practice_Problems\\PayrollProject\\EmployeeRecord.cs",
+              "RelativeDocumentMoniker": "EmployeeRecord.cs",
+              "ToolTip": "C:\\Infinite_Training\\Practice_Problems\\PayrollProject\\EmployeeRecord.cs",
+              "RelativeToolTip": "EmployeeRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:23:54.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Infinite_Training\\Practice_Problems\\PayrollProject\\Class1.cs",
+              "RelativeDocumentMoniker": "Class1.cs",
+              "ToolTip": "C:\\Infinite_Training\\Practice_Problems\\PayrollProject\\Class1.cs",
+              "RelativeToolTip": "Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:21:16.582Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
